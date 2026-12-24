@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/shivansh1512x/DSA-in-Java/tree/master/0002-add-two-numbers) |
 | [0268-missing-number](https://github.com/shivansh1512x/DSA-in-Java/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/shivansh1512x/DSA-in-Java/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivansh1512x/DSA-in-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivansh1512x/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/shivansh1512x/DSA-in-Java/tree/master/1201-ugly-number-iii) |
@@ -591,4 +592,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/shivansh1512x/DSA-in-Java/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shivansh1512x/DSA-in-Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
