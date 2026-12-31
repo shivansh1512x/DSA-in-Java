@@ -532,6 +532,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shivansh1512x/DSA-in-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/shivansh1512x/DSA-in-Java/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/shivansh1512x/DSA-in-Java/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shivansh1512x/DSA-in-Java/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shivansh1512x/DSA-in-Java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
